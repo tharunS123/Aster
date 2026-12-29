@@ -12,4 +12,4 @@ Include Aster's version and build, your macOS version, the steps to reproduce, a
 
 You'll get a reply from the maintainer. Aster is a small beta project, so there is no fixed response time and no bug bounty.
 
-Note that Aster is ad hoc signed and not notarized, and its source code is private.
+Note that Aster is signed with its own certificate and not notarized, and its source code is private.
