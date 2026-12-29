@@ -23,14 +23,10 @@ labels: bug
 - macOS version:
 - Mac model (Apple silicon only is supported):
 - App you were dictating into (if relevant):
-- Speech engine: Apple / Whisper turbo
 
 **What Aster showed** (overlay or recovery panel text, screenshot)
 
-**Evidence** (optional)
-Relevant log lines only. Aster's logs contain no transcript text or app names:
-```
-log show --last 10m --predicate 'subsystem == "app.aster.Aster"' --info
-```
+**Problem report** (optional)
+If you sent a problem report by email (Report a Problem… in Aster), put only its report ID here (`AST-XXXX-XXXX`). Please don't attach the report or paste log lines: they show when you used Aster and, with Start by sound on, when you were away from your Mac.
 
-**Permissions** (Microphone / Accessibility granted? Did you update Aster since granting them?)
+**Permissions** (Microphone / Accessibility granted? Updates keep them; coming from 0.8.5 or earlier, they need granting once more.)

@@ -9,14 +9,21 @@ Thanks for helping. Aster's source code is private, so this repository doesn't t
 - **Versions:** Aster's version and build (open the Aster window, then Aster › About Aster), your macOS version and your Mac model.
 - **What happened and what you expected**, and whether it happens every time.
 - **What Aster showed:** the overlay or recovery panel text, or a screenshot.
-- **The app you were dictating into**, if it matters, and the speech engine (Apple or Whisper turbo).
-- **Permissions:** are Microphone and Accessibility on? Did you update since you granted them? Each new version needs them granted again.
+- **The app you were dictating into**, if it matters.
+- **Permissions:** are Microphone and Accessibility on? Updates keep them. Coming from 0.8.5 or earlier, they need granting once more.
 
-**Never paste what you dictated, meeting text, or anything private.** Describe it instead ("a two-sentence email with a phone number"). Aster's logs contain no dictated text or app names, so relevant log lines are safe to share:
+**Never paste what you dictated, meeting text, or anything private.** Describe it instead ("a two-sentence email with a phone number").
 
-```bash
-log show --last 10m --predicate 'subsystem == "app.aster.Aster"' --info
-```
+### Sending a problem report
+
+If Aster got something wrong, a problem report helps find out why:
+
+1. In Aster, choose **Report a Problem…** (menu bar icon, the Help page, or **Settings › Privacy and data**).
+2. Pick when it happened, read the report, and click **Save…**.
+3. Click **Start an Email…**, attach the saved file, and send it.
+4. Put only the report ID (`AST-XXXX-XXXX`) in the public issue.
+
+**Don't attach the report, or paste log lines, in a public issue.** They never hold what you dictated or app names, but they show when you used Aster and, with Start by sound on, when you were away from your Mac.
 
 ## Suggesting a feature
 
